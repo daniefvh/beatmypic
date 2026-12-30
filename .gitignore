@@ -1,0 +1,14 @@
+# Build output
+[Bb]in/
+[Oo]bj/
+
+# Visual Studio user files
+*.suo
+*.user
+.vs/
+
+# NuGet packages (restored from packages.config)
+/packages/
+
+# macOS
+.DS_Store
